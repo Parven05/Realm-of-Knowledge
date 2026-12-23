@@ -1,27 +1,55 @@
-![Status](https://badgen.net/badge/Status/Release/orange?icon=github)
-![Engine](https://badgen.net/badge/Engine/Unity/blue)
-![License](https://badgen.net/badge/license/MIT/green)
+# Realm of Knowledge
 
-## **Quiz based Educational Game**
-![realm1](https://github.com/user-attachments/assets/c458581d-6060-4997-8bd6-bd608d7d5127)
-![realm2](https://github.com/user-attachments/assets/67261873-a080-4c25-9f42-7782fe513afc)
-![realm3](https://github.com/user-attachments/assets/65db7ee7-67ee-4636-be8c-93258a8360bd)
-![realm4](https://github.com/user-attachments/assets/498f2d5f-073b-40a4-b9b5-34524ff19e9d)
+[![AI-DECLARATION: assist](https://img.shields.io/badge/䷼%20AI--DECLARATION-assist-fef9c3?labelColor=fef9c3)](https://ai-declaration.md)
+[![Maintenance: inactive](https://img.shields.io/badge/maintenance-inactive-orange)](#project-status)
 
-Real of Knowledge is a puzzle-adventure game that blends logic challenges with programming quizzes. Players use cubes to activate switches, open doors, and solve obstacles to progress.
+A first-person educational puzzle-adventure game made in Unity. Players use cubes and switches to solve environmental puzzles and answer programming quizzes to progress.
 
-Features:
+![Puzzle room](https://github.com/user-attachments/assets/c458581d-6060-4997-8bd6-bd608d7d5127)
 
-- Interactive cube mechanics
-- Programming questions on C++, Python, Java, and JavaScript
-- Topics include syntax, algorithms, and data structures
-- Built-in cheatsheet for hints when you're stuck
-- A fun and educational journey for gamers and aspiring programmers!
+![Game scene](https://github.com/user-attachments/assets/67261873-a080-4c25-9f42-7782fe513afc)
 
-## **Official Release:**
-Made for Windows PC, Mac & Linux
+![Programming quiz](https://github.com/user-attachments/assets/65db7ee7-67ee-4636-be8c-93258a8360bd)
 
-[![Itch_Banner](https://user-images.githubusercontent.com/101796812/258836620-b6e0f0b1-6a21-45ee-9dc3-74f1b103ab58.png)](https://parven.itch.io/realm-of-knowledge)
+![Realm of Knowledge environment](https://github.com/user-attachments/assets/498f2d5f-073b-40a4-b9b5-34524ff19e9d)
 
-## **Debug Release:**
-https://github.com/Parven05/Realm-of-Knowledge/releases/tag/v.1.1-beta
+## Features
+
+- First-person exploration and interactive cube puzzles
+- Door and switch mechanics
+- Programming questions covering C++, Python, Java and JavaScript
+- Built-in cheatsheets and quiz scoring
+- Classic and Fun game modes
+
+## Getting started
+
+Requires Unity 2022.3.8f1.
+
+1. Clone this repository and open its root folder in Unity Hub.
+2. Let Unity restore the project packages and open [Main Menu.unity](Assets/Scenes/Main%20Menu.unity).
+3. Enter Play mode.
+
+Download the [game release](https://parven.itch.io/realm-of-knowledge) or the [debug release](https://github.com/Parven05/Realm-of-Knowledge/releases/tag/v.1.1-beta).
+
+Follow the [setup guide](docs/getting-started.md) for detailed instructions.
+
+## Documentation
+
+| Guide | Description |
+| --- | --- |
+| [Getting started](docs/getting-started.md) | Unity setup, releases and player controls |
+| [Architecture](docs/architecture.md) | Scene flow and gameplay components |
+| [Gameplay and quizzes](docs/gameplay-and-quizzes.md) | Cube interactions, question selection and scoring |
+| [Limitations](docs/limitations.md) | Code structure, shared state and quiz correctness |
+
+## Project status
+
+Active development and maintenance have ended. The source code and documentation remain available for learning and reference. Feel free to fork and improve the project under its license.
+
+## AI declaration
+
+The project was developed without AI assistance. AI was used only for documentation. See the [AI declaration](AI-DECLARATION.md) for details.
+
+## License
+
+Licensed under the [MIT License](LICENSE).
