@@ -31,6 +31,6 @@ The [MainMenu](../Assets/_Scripts/MainMenu.cs) component fades music and loads t
 
 Scene objects communicate through collision and trigger callbacks, Inspector references and shared event actions. The player interacts with cubes to activate switches or quiz terminals. The quiz system pauses gameplay while showing questions and manages completion through the score and completion handler.
 
-The repository includes both older scripts and a later set under [Improved Scripts](../Assets/_Scripts/_Improved%20Scripts/). For a particular door or puzzle, inspect the active component on its scene object before changing the code.
+The repository includes older scripts as well as a later set under [Improved Scripts](../Assets/_Scripts/_Improved%20Scripts/). Before changing the code for a particular door or puzzle, inspect the active component on its scene object.
 
 Continue with [gameplay and quizzes](gameplay-and-quizzes.md).

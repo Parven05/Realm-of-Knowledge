@@ -12,7 +12,7 @@
 ## Quiz and puzzle correctness
 
 - Question selection always requests five entries and assumes the configured answer count matches the UI buttons. Incorrectly configured question data can cause index errors.
-- The quiz completion indicator uses a ten-point score threshold, while [QuizDoorOpener](../Assets/_Scripts/Quiz%20System/QuizDoorOpener.cs) checks whether the quiz has finished. If that component is used, door unlocking can follow different criteria from successful completion.
+- The quiz completion indicator uses a ten-point score threshold. [QuizDoorOpener](../Assets/_Scripts/Quiz%20System/QuizDoorOpener.cs) checks whether the quiz has finished. If that component is used, door unlocking can follow different criteria from successful completion.
 - [PickupScript](../Assets/_Scripts/Player/PickupScript.cs) assumes a selected collider has a rigidbody. Objects incorrectly placed on the pickup layer can produce a null reference.
 
 See [gameplay and quizzes](gameplay-and-quizzes.md) for the relevant scripts and data.

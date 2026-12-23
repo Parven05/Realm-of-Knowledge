@@ -17,7 +17,7 @@
 5. Correct answers award configured score points. Results show the number of correct answers and the total score.
 6. When the score reaches the room limit, [QuizCompletionHandler](../Assets/_Scripts/Quiz%20System/QuizCompletionHandler.cs) changes the completion indicator to green and raises a completion event.
 
-The [ScoreManager](../Assets/_Scripts/ScoreManager.cs) caps the score at ten points. The quiz offers retry and exit actions which reset quiz state and update gameplay pause and UI state.
+The [ScoreManager](../Assets/_Scripts/ScoreManager.cs) caps the score at ten points. The quiz offers retry and exit actions. These actions reset the quiz state and update gameplay pause and UI state.
 
 ## Question data
 
@@ -34,6 +34,6 @@ To edit a question, select the relevant QuizManager component in the Inspector a
 
 ## Cheatsheets
 
-[CheatsheetTrigger](../Assets/_Scripts/_Improved%20Scripts/CheatsheetTrigger.cs) toggles a reference canvas when the player presses E nearby, pausing the scene while the cheatsheet is displayed.
+When you press E near [CheatsheetTrigger](../Assets/_Scripts/_Improved%20Scripts/CheatsheetTrigger.cs), it toggles a reference canvas. This pauses the scene while the cheatsheet is displayed.
 
 See [limitations](limitations.md) for quiz and state-management concerns.
