@@ -27,11 +27,3 @@ To export a build, open **File > Build Settings** and select Windows, macOS, or 
 ## First run
 
 In the main menu, choose Classic or Fun. Use the WASD keys and the mouse to move around. Press **E** to pick up or release an object, interact with an activated quiz, or open a nearby cheatsheet. Use Space to jump, Left Shift to sprint, and Escape to open the pause menu.
-
-## Troubleshooting
-
-| Problem | Check |
-| --- | --- |
-| Editor version mismatch | Use the recorded version to avoid unnecessary asset and package migrations. |
-| Missing package or scripts | Allow the Package Manager to restore dependencies and inspect the Console. |
-| Blank scene or missing UI | Open the configured scene, enter Play mode and check component references in the Inspector. |
