@@ -35,5 +35,3 @@ In the main menu, choose Classic or Fun. Use the WASD keys and the mouse to move
 | Editor version mismatch | Use the recorded version to avoid unnecessary asset and package migrations. |
 | Missing package or scripts | Allow the Package Manager to restore dependencies and inspect the Console. |
 | Blank scene or missing UI | Open the configured scene, enter Play mode and check component references in the Inspector. |
-
-Continue with the [architecture guide](architecture.md).
