@@ -8,4 +8,4 @@ Open [Main Menu.unity](Assets/Scenes/Main%20Menu.unity) in Unity 2022.3.8f1 and 
 
 I wrote the original code by hand without AI. [AI use](AI-DECLARATION.md) was limited to documentation.
 
-Archived · [MIT](LICENSE)
+<sub>Archived · [MIT](LICENSE)</sub>
